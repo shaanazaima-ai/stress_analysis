@@ -1,0 +1,12 @@
+# ── Web framework ─────────────────────────────────────────────────────────────
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+
+# ── ML / Data ─────────────────────────────────────────────────────────────────
+scikit-learn==1.5.2
+pandas==2.2.3
+numpy==1.26.4
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-multipart==0.0.12    # required by FastAPI for form data support
